@@ -4,15 +4,12 @@
 
 **Fundamentos, padrões e cenários reais de Engenharia de Dados com Modern Data Stack**
 
-[![Stars](https://img.shields.io/github/stars/seu-usuario/data-engineering-fundamentals?style=for-the-badge&color=FFD700)](https://github.com/seu-usuario/data-engineering-fundamentals/stargazers)
-[![Forks](https://img.shields.io/github/forks/seu-usuario/data-engineering-fundamentals?style=for-the-badge&color=4A90D9)](https://github.com/seu-usuario/data-engineering-fundamentals/forks)
-[![License](https://img.shields.io/github/license/seu-usuario/data-engineering-fundamentals?style=for-the-badge)](LICENSE)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Fabio-0077B5?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/seu-usuario)
-
 <br/>
 
 > *Este repositório reúne fundamentos, padrões de design e cenários end-to-end de Engenharia de Dados.*  
 > *Cada módulo é independente, documentado e rodável localmente com Docker.*
+
+> *Use para Aprender e Treinar*
 
 <br/>
 
@@ -33,18 +30,22 @@
 ## 📋 Índice
 
 - [Sobre o Repositório](#-sobre-o-repositório)
+- [Roadmap](#-roadmap)
 - [Arquitetura de Referência](#-arquitetura-de-referência)
 - [Módulos](#-módulos)
-  - [Cloud Fundamentals](#01---cloud-fundamentals)
-  - [Data Ingestion & Storage](#02---data-ingestion--storage)
-  - [Data Transformation & Processing](#03---data-transformation--processing)
-  - [Orchestration](#04---orchestration)
-  - [Modern Data Stack — Cenários End-to-End](#05---modern-data-stack--cenários-end-to-end)
-  - [Data Quality & Observability](#06---data-quality--observability)
+  - [01 · Cloud Fundamentals](#01---cloud-fundamentals)
+  - [02 · Data Ingestion & Storage](#02---data-ingestion--storage)
+  - [03 · Data Transformation & Processing](#03---data-transformation--processing)
+  - [04 · Orchestration](#04---orchestration)
+  - [05 · Modern Data Stack — Cenários End-to-End](#05---modern-data-stack--cenários-end-to-end)
+  - [06 · Data Quality & Observability](#06---data-quality--observability)
+- [Cenários Para Praticar](#-cenários)
+  - [Cenário 1 — E-commerce Analytics](#-cenário-1--e-commerce-analytics)
+  - [Cenário 2 — Streaming de Eventos](#-cenário-2--streaming-de-eventos-clickstream)
+  - [Cenário 3 — Lakehouse Moderno](#-cenário-3--lakehouse-moderno)
+  - [Cenário 4 — ELT Pipeline Completo](#-cenário-4--elt-pipeline-completo-mais-didático)
 - [Como Rodar Localmente](#-como-rodar-localmente)
 - [Decisões de Design](#-decisões-de-design)
-- [Roadmap](#-roadmap)
-- [Contribuindo](#-contribuindo)
 
 ---
 
@@ -66,6 +67,11 @@ Este repositório foi criado para ser uma **referência prática e técnica** de
 - Padrões usados em produção: Medallion Architecture, SCD, ELT, Streaming
 - Comparação de ferramentas com contexto de quando usar cada uma
 
+---
+
+## 🗺️ Roadmap
+
+![alt text](diagrama-repositorio.png)
 ---
 
 ## 🏛️ Arquitetura de Referência
@@ -211,6 +217,7 @@ Orquestração de pipelines com foco em observabilidade, retry e dependências.
 Cenários completos que simulam problemas reais de negócio com stack moderna.
 
 ---
+## 🧠 Cenários
 
 #### 🛒 Cenário 1 — E-commerce Analytics
 
@@ -303,7 +310,7 @@ Qualidade de dados como parte do pipeline, não como afterthought.
 
 ```bash
 # Clone o repositório
-git clone https://github.com/seu-usuario/data-engineering-fundamentals.git
+git clone https://github.com/fabiomarcolia/data-engineering-fundamentals.git
 cd data-engineering-fundamentals
 
 # Entre no cenário desejado
@@ -344,43 +351,17 @@ ACID transactions, schema evolution e time travel são necessários em produçã
 
 ---
 
-## 🗺️ Roadmap
 
-- [x] Estrutura base do repositório
-- [x] Cenário 4 — ELT Pipeline Completo
-- [ ] Cenário 1 — E-commerce Analytics
-- [ ] Cenário 2 — Streaming com Kafka + Spark
-- [ ] Cenário 3 — Lakehouse com Iceberg
-- [ ] Módulo Cloud Fundamentals (AWS)
-- [ ] Módulo dbt Core completo
-- [ ] Integração CI/CD com GitHub Actions
-- [ ] Módulo Data Quality com Great Expectations
+## Autor - Fabio Marçolia | Carreira em Dados & IA
 
-> 💡 Tem uma sugestão? Abra uma [Issue](https://github.com/seu-usuario/data-engineering-fundamentals/issues)
+Para mais conteúdo Carreira em Dados e IA, ou se quiser falar comigo sobre dúvidas, sugestões ou feedback:
 
----
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Fabio_Marçolia-0077B5?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/fabiomarcolia)
+- Mais Recursos de Carreira: [Veja aqui](https://topmate.io/fabiomarcolia)
 
-## 🤝 Contribuindo
+Agradeço seu apoio e fique a vontade de entrar em contato comigo!
 
-Contribuições são bem-vindas. Leia o [CONTRIBUTING.md](./CONTRIBUTING.md) antes de abrir um PR.
-
-```bash
-# Instale as dependências de desenvolvimento
-pip install -r requirements-dev.txt
-
-# Configure os pre-commit hooks
-pre-commit install
-
-# Verifique o código antes de commitar
-make lint
-```
-
----
-
-<div align="center">
 
 **Se este repositório foi útil para você, considere deixar uma ⭐**
 
-Feito por [Fabio](https://linkedin.com/in/seu-usuario) · [LinkedIn](https://linkedin.com/in/seu-usuario) · [Abrir Issue](https://github.com/seu-usuario/data-engineering-fundamentals/issues)
-
-</div>
+---
